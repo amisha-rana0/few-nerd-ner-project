@@ -1,0 +1,4 @@
+Model,Params,Training Schema,8-Class Coarse Macro F1,3-Class Shared Macro F1
+guishe/nuner-v2_fewnerd_fine_super,~125M,Few-NERD (66 fine),0.820 (P 0.816 / R 0.824),0.878 (P 0.873 / R 0.884)
+guishe/nuner-v1_fewnerd_coarse_super,~0.1B,Few-NERD (8 coarse),0.827 (P 0.822 / R 0.834),0.884 (P 0.876 / R 0.892)
+dslim/distilbert-NER,~66M,CoNLL-2003 (4 coarse),N/A (CoNLL-2003 schema),0.746 (P 0.688 / R 0.815)
